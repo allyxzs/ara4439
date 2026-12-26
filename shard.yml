@@ -1,0 +1,7 @@
+name: ara4439
+version: 1.0.0
+description: ARA 4439 Curator Biographies & Memoirs reading agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
